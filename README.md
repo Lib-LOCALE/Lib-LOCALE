@@ -1,6 +1,6 @@
 <img src="assets/banner.svg" alt="Lib-LOCALE: an animated isometric house, next to hello in eight languages" width="100%">
 
-I make desktop apps, and help open source speak more languages.<br>**[See my portfolio](https://anthony-blanchard-portfolio.netlify.app/)**
+I make desktop apps, and help open source speak more languages.<br>**[See my portfolio](https://anthony-blanchard-portfolio.netlify.app/)** · **[LinkedIn](https://www.linkedin.com/in/anthony-blanchard/)**
 
 <br>
 
